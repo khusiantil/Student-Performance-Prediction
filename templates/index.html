@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<title>Student Performance Predictor</title>
+
+<style>
+
+body{
+margin:0;
+padding:0;
+font-family: Arial, Helvetica, sans-serif;
+background: linear-gradient(to right, #4facfe, #00f2fe);
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.container{
+
+background:white;
+padding:30px 40px;
+border-radius:12px;
+box-shadow:0 0 20px rgba(0,0,0,0.2);
+width:350px;
+text-align:center;
+
+}
+
+h1{
+
+margin-bottom:20px;
+color:#333;
+
+}
+
+input{
+
+width:90%;
+padding:10px;
+margin:8px 0;
+border-radius:6px;
+border:1px solid #ccc;
+font-size:14px;
+
+}
+
+input:focus{
+
+border-color:#4facfe;
+outline:none;
+
+}
+
+button{
+
+width:95%;
+padding:12px;
+margin-top:10px;
+border:none;
+border-radius:6px;
+background:#4facfe;
+color:white;
+font-size:16px;
+cursor:pointer;
+
+}
+
+button:hover{
+
+background:#00c6ff;
+
+}
+
+.result{
+
+margin-top:20px;
+font-size:20px;
+color:green;
+font-weight:bold;
+
+}
+
+.footer{
+
+margin-top:15px;
+font-size:12px;
+color:gray;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+
+<div class="container">
+
+<h1>Student Performance Prediction</h1>
+
+<form action="/predict" method="post">
+
+<input type="text" name="hours" placeholder="Hours Studied" required>
+
+<input type="text" name="sleep" placeholder="Sleep Hours" required>
+
+<input type="text" name="scores" placeholder="Previous Scores" required>
+
+<input type="text" name="activities" placeholder="Activities (0 or 1)" required>
+
+<input type="text" name="papers" placeholder="Sample Papers Practiced" required>
+
+<button type="submit">Predict Performance</button>
+
+</form>
+
+
+<div class="result">
+
+{{ prediction_text }}
+
+</div>
+
+
+<div class="footer">
+
+Student Performance ML Project
+
+</div>
+
+
+</div>
+
+
+</body>
+
+</html>
